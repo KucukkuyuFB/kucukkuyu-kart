@@ -1,7 +1,7 @@
 [
   {
     "kartKodu": "KKT-10001-M4N8B",
-    "uyeNo": "10001",
+    "uyeNo": "00001",
     "adSoyad": "Abdullah Önen",
     "telefon": "905433160849",
     "uyelikTipi": "Kurucu Üye",
@@ -18,7 +18,7 @@
   },
   {
     "kartKodu": "KKT-10002-X7P2Q",
-    "uyeNo": "10002",
+    "uyeNo": "00002",
     "adSoyad": "C.Suha Sönmez",
     "telefon": "905358290562",
     "uyelikTipi": "Kurucu Üye",
@@ -35,7 +35,7 @@
   },
   {
     "kartKodu": "KKT-10003-R9T3L",
-    "uyeNo": "10003",
+    "uyeNo": "00003",
     "adSoyad": "Hasan Özdemir",
     "telefon": "905439179738",
     "uyelikTipi": "Kurucu Üye",
@@ -52,7 +52,7 @@
   },
   {
     "kartKodu": "KKT-10004-V6C1Z",
-    "uyeNo": "10004",
+    "uyeNo": "00004",
     "adSoyad": "Erdal Aydın Bayar",
     "telefon": "905458335369",
     "uyelikTipi": "Kurucu Üye",
@@ -69,7 +69,7 @@
   },
   {
     "kartKodu": "KKT-10005-H2K7S",
-    "uyeNo": "10005",
+    "uyeNo": "00005",
     "adSoyad": "Onur Demirkoparan",
     "telefon": "905449075434",
     "uyelikTipi": "Kurucu Üye",
@@ -86,7 +86,7 @@
   },
   {
     "kartKodu": "KKT-20001-YEVML",
-    "uyeNo": "20001",
+    "uyeNo": "00010",
     "adSoyad": "Tuncay Özer",
     "telefon": "905550357084",
     "uyelikTipi": "Üye",
@@ -103,7 +103,7 @@
   },
   {
     "kartKodu": "KKT-10006-QGD2C",
-    "uyeNo": "10006",
+    "uyeNo": "00006",
     "adSoyad": "İbrahim Tarihçi",
     "telefon": "905444272449",
     "uyelikTipi": "Kurucu Üye",
@@ -120,7 +120,7 @@
   },
   {
     "kartKodu": "KKT-10007-LLUJ7",
-    "uyeNo": "10007",
+    "uyeNo": "00007",
     "adSoyad": "Mehmet Öğütçü",
     "telefon": "905344218401",
     "uyelikTipi": "Kurucu Üye",
@@ -137,7 +137,7 @@
   },
   {
     "kartKodu": "KKT-10008-5QK4D",
-    "uyeNo": "10008",
+    "uyeNo": "00008",
     "adSoyad": "Volkan Yavuz",
     "telefon": "5418149703",
     "uyelikTipi": "Kurucu Üye",
@@ -154,7 +154,7 @@
   },
   {
     "kartKodu": "KKT-10009-QYBNG",
-    "uyeNo": "10009",
+    "uyeNo": "00009",
     "adSoyad": "Tolga Karanlık",
     "telefon": "5522630132",
     "uyelikTipi": "Kurucu Üye",
@@ -171,7 +171,7 @@
   },
   {
     "kartKodu": "KKT-20002-Z2KUL",
-    "uyeNo": "20002",
+    "uyeNo": "00011",
     "adSoyad": "İbrahim Kızıl",
     "telefon": "5382503276",
     "uyelikTipi": "Üye",
@@ -188,7 +188,7 @@
   },
   {
     "kartKodu": "KKT-20003-EGSJT",
-    "uyeNo": "20003",
+    "uyeNo": "00012",
     "adSoyad": "Murat candemir",
     "telefon": "5354326195",
     "uyelikTipi": "Üye",
