@@ -38,12 +38,13 @@ body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,#06
 
 .topHeader{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:18px}
 .topLeft{flex:1;min-width:0}
-.memberTypeBadge{display:inline-block;background:#fff1a8;color:#071d49;font-size:16px;font-weight:900;padding:11px 18px;border-radius:999px;margin:0 0 18px}
+.memberTypeBadge{display:inline-block;background:#ffffff;color:#071d49;font-size:16px;font-weight:900;padding:11px 18px;border-radius:999px;margin:0 0 18px}
 .memberName{font-size:36px;line-height:1.05;font-weight:900;color:#071d49;margin:0}
 .topRight{min-width:105px;text-align:right;padding-top:6px}
 .memberNoLabel{font-size:12px;color:#7b8494;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
 .memberNoValue{font-size:32px;font-weight:900;color:#071d49;line-height:1.05}
 
+.memberTypeBadge.founder{background:#ffd500;color:#071d49}
 .membershipBadge{
   display:inline-block;
   background:#fff1a8;
@@ -230,7 +231,7 @@ fetch("./members.json?v="+Date.now(),{cache:"no-store"})
  document.getElementById("kart").innerHTML=
    '<div class="topHeader">'+
      '<div class="topLeft">'+
-       '<div class="memberTypeBadge">'+esc(m.uyelikTipi||m.tip||"")+'</div>'+
+       '<div class="memberTypeBadge'+(String(m.uyelikTipi||m.tip||"").toLocaleLowerCase("tr-TR").includes("kurucu")?" founder":"")+'">'+esc(m.uyelikTipi||m.tip||"")+'</div>'+
        '<div class="memberName">'+esc(m.adSoyad)+'</div>'+
      '</div>'+
      '<div class="topRight">'+
