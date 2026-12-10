@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Duyurular | Küçükkuyu Fenerbahçe Gönüllüleri</title>
+<title>Duyurular | Küçükkuyu 1907</title>
 <style>
 :root{--navy:#071d49;--yellow:#ffd500}
 *{box-sizing:border-box}
@@ -40,13 +40,15 @@ body{margin:0;background:#eef2f7;font-family:Arial,Helvetica,sans-serif;color:#0
 .confetti span:nth-child(6){left:82%;top:-11px;background:#a855f7;animation-delay:.9s}
 @keyframes fall{0%{transform:translateY(0) rotate(0deg);opacity:0}10%{opacity:1}100%{transform:translateY(120px) rotate(220deg);opacity:0}}
 @media(max-width:520px){.ann.birthday{padding-right:84px}.balloon{width:18px;height:24px}.balloon:after{top:24px}.birthdayDecor{right:8px;gap:6px}}
+.newBrandLogo{width:88px;height:88px;object-fit:contain;border-radius:50%;display:block;margin:0 auto 12px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
+    <img class="newBrandLogo" src="./brand/kucukkuyu-1907.webp?v=1" alt="Küçükkuyu 1907">
     <div class="title">Duyurular</div>
-    <div class="sub">Küçükkuyu Fenerbahçe Gönüllüleri</div>
+    <div class="sub">Küçükkuyu 1907</div>
   </div>
   <div class="card">
     <div id="list" class="empty">Duyurular yükleniyor...</div>
@@ -101,8 +103,8 @@ fetch("./duyurular.json?v="+Date.now(),{cache:"no-store"})
    const tarih=isBirthday?"":((x.baslangic||x.bitis)?'<div class="date">'+esc(x.baslangic||"")+(x.bitis?' - '+esc(x.bitis):'')+'</div>':"");
    const btn=(x.link&&x.buton)?'<a class="btn" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+esc(x.buton)+'</a>':"";
    const dekor=isBirthday?'<div class="birthdayDecor"><div class="balloon red"></div><div class="balloon blue"></div><div class="balloon yellow"></div></div><div class="confetti"><span></span><span></span><span></span><span></span><span></span><span></span></div>':"";
-   const baslik=isBirthday?"🎉 DOĞUM GÜNÜ":esc(x.baslik||"Duyuru");
-   return '<div class="ann '+(isBirthday?'birthday':'')+'">'+dekor+'<h3>'+baslik+'</h3><p>'+esc(x.metin||"")+'</p>'+tarih+btn+'</div>';
+   const baslik=isBirthday?"🎉 DOĞUM GÜNÜ":esc(String(x.baslik||"Duyuru").replace(/Küçükkuyu Fenerbahçe Gönüllüleri|KÜÇÜKKUYU FENERBAHÇE GÖNÜLLÜLERİ/g,"Küçükkuyu 1907"));
+   return '<div class="ann '+(isBirthday?'birthday':'')+'">'+dekor+'<h3>'+baslik+'</h3><p>'+esc(String(x.metin||"").replace(/Küçükkuyu Fenerbahçe Gönüllüleri|KÜÇÜKKUYU FENERBAHÇE GÖNÜLLÜLERİ/g,"Küçükkuyu 1907"))+'</p>'+tarih+btn+'</div>';
  }).join("");
 })
 .catch(()=>{

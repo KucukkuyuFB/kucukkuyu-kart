@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Üye İşyeri Doğrulama</title>
+<title>Üye İşyeri Doğrulama | Küçükkuyu 1907</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,#071d49 0,#0b2a5b 42%,#f3f5f8 42%);min-height:100vh;color:#071d49}
@@ -23,12 +23,14 @@ body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,#07
 .name{font-size:23px;font-weight:900;color:#071d49}
 .note{margin-top:18px;color:#7b8494;font-size:12px;font-weight:700;line-height:1.5}
 .loading,.error{padding:34px 24px;text-align:center;font-size:18px}
+.newBrandLogo{width:88px;height:88px;object-fit:contain;border-radius:50%;display:block;margin:0 auto 12px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="head">
-    <h1>KÜÇÜKKUYU FENERBAHÇE GÖNÜLLÜLERİ</h1>
+    <img class="newBrandLogo" src="./brand/kucukkuyu-1907.webp?v=1" alt="Küçükkuyu 1907">
+    <h1>KÜÇÜKKUYU 1907</h1>
     <p>ÜYE İŞYERİ DOĞRULAMA</p>
   </div>
   <div class="card">
@@ -61,7 +63,7 @@ if(!kod){
           ? 'isimli üyemizin üyeliği <strong>AKTİF</strong> olup, üye işyeri imkanlarından faydalanabilir.'
           : 'isimli üyemizin üyeliği <strong>PASİF</strong> durumdadır, üye işyeri imkanlarından faydalanamaz.')+
         '</div>'+
-        '<div class="note">Küçükkuyu Fenerbahçe Gönüllüleri<br>Dijital Doğrulama Sistemi</div>';
+        '<div class="note">Küçükkuyu 1907<br>Dijital Doğrulama Sistemi</div>';
     })
     .catch(function(){hata("Üyelik bilgileri alınamadı.");});
 }

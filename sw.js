@@ -1,5 +1,5 @@
-const CACHE_NAME="kucukkuyu-kart-v2";
-const STATIC_ASSETS=["./","./index.html","./isyerleri.html","./verify.html","./icon-192.png","./icon-512.png"];
+const CACHE_NAME="kucukkuyu-kart-v3";
+const STATIC_ASSETS=["./","./index.html","./isyerleri.html","./verify.html","./icon-192.png","./icon-512.png","./brand/kucukkuyu-1907.webp"];
 self.addEventListener("install",function(event){
   event.waitUntil(
     caches.open(CACHE_NAME).then(function(cache){
@@ -20,6 +20,7 @@ self.addEventListener("fetch",function(event){
   const url=new URL(event.request.url);
 
   if(
+    url.pathname.endsWith("/brand/kucukkuyu-1907.webp") ||
     url.pathname.endsWith("/members.json") ||
     url.pathname.endsWith("/manifest.json") ||
     url.pathname.endsWith("/icon-192.png") ||
