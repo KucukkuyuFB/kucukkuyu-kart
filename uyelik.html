@@ -51,12 +51,9 @@ button:disabled{opacity:.55;cursor:default}
         <label>Doğum Tarihi</label>
         <input name="dogumTarihi" type="date" required>
 
-        <label>Üyelik Tipi</label>
-        <select name="uyelikTipi" required>
-          <option value="">Seçiniz</option>
-          <option value="Üye">Üye - Aidat Bedeli 300 TL</option>
-          <option value="Kurucu Üye">Kurucu Üye - Aidat Bedeli 500 TL</option>
-        </select>
+        <label>Üyelik</label>
+        <div style="padding:14px;border:1px solid #d8dee8;border-radius:12px;font-weight:800">Üye — Aylık aidat 300 TL</div>
+        <input type="hidden" name="uyelikTipi" value="Üye">
 <label class="check">
           <input type="checkbox" name="kvkk" required>
           <span>Başvuru kapsamında verdiğim kişisel bilgilerin üyelik işlemlerinin yürütülmesi amacıyla kullanılmasını kabul ediyorum.</span>
@@ -84,6 +81,7 @@ form.addEventListener("submit",async e=>{
   btn.disabled=true;
   try{
     const fd=new FormData(form);
+    fd.set("uyelikTipi","Üye");
     fd.set("kvkk",form.kvkk.checked?"EVET":"HAYIR");
     const res=await fetch(ENDPOINT,{method:"POST",body:fd});
     const out=await res.json();
