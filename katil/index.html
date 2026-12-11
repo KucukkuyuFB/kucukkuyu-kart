@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<base href="../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Küçükkuyu 1907 | Gel Bize Katıl</title>
+<meta name="description" content="Küçükkuyu 1907 ailesine katıl, dijital taraftar kartını al, üye işyeri avantajlarından yararlan ve etkinliklerden haberdar ol.">
+<style>
+:root{--navy:#071d49;--navy2:#0b2a5b;--yellow:#ffd500;--paper:#f5f7fb;--text:#0b1e3d;--muted:#667085}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--text)}
+a{text-decoration:none}
+.hero{position:relative;min-height:760px;overflow:hidden;color:#fff;background:#071d49}
+.heroBg{position:absolute;inset:0;background:
+ linear-gradient(90deg,rgba(2,15,42,.96) 0%,rgba(5,29,73,.88) 42%,rgba(5,29,73,.38) 73%,rgba(5,29,73,.18) 100%),
+ url("https://commons.wikimedia.org/wiki/Special:Redirect/file/K%C3%BC%C3%A7%C3%BCkkuyu%20Sahil%20(27072023).jpg") center 60%/cover no-repeat;
+ transform:scale(1.03)}
+.heroGlow{position:absolute;inset:auto -15% -220px -15%;height:430px;background:radial-gradient(ellipse,rgba(255,213,0,.30),transparent 65%)}
+.nav{max-width:1240px;margin:auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px;position:relative;z-index:3;border-bottom:1px solid rgba(255,255,255,.22)}
+.brand{display:flex;align-items:center;gap:0;color:#fff;font-weight:900;letter-spacing:.5px}
+.brandLogoImg{border-radius:50%;display:block;width:130px;height:130px;object-fit:contain;flex:0 0 auto}
+
+
+.brand span{font-size:30px;line-height:1.18}.brand small{display:block;color:var(--yellow);font-size:14px;letter-spacing:1.7px;margin-top:8px}
+.navBtn{background:var(--yellow);color:var(--navy);font-weight:900;padding:13px 18px;border-radius:13px;box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.heroInner{max-width:1240px;margin:auto;padding:48px 28px 92px;position:relative;z-index:2}
+.heroLogo{display:none}
+.eyebrow{color:var(--yellow);font-size:14px;font-weight:900;letter-spacing:1.7px}
+h1{font-size:72px;line-height:1.02;margin:16px 0 14px;max-width:980px;text-shadow:0 5px 20px rgba(0,0,0,.42)}
+.script{font-family:Georgia,serif;font-style:italic;color:var(--yellow);font-size:68px;font-weight:800;line-height:1;margin:4px 0 26px;text-shadow:0 5px 20px rgba(0,0,0,.38)}
+.heroText{font-size:21px;line-height:1.65;color:#edf3ff;max-width:920px}
+.heroInner>div{max-width:980px;margin-left:0}
+.ctaRow{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.primary{background:var(--yellow);color:var(--navy);font-weight:900;padding:18px 28px;border-radius:15px;box-shadow:0 10px 24px rgba(255,213,0,.24)}
+.secondary{border:2px solid rgba(255,255,255,.8);color:#fff;font-weight:900;padding:16px 26px;border-radius:15px;background:rgba(5,29,73,.36)}
+.section{max-width:1180px;margin:auto;padding:68px 22px}
+.sectionTitle{text-align:center;margin-bottom:34px}
+.sectionTitle .kicker{color:#c49f00;font-weight:900;font-size:13px;letter-spacing:1.5px}
+.sectionTitle h2{font-size:38px;margin:8px 0 10px;color:var(--navy)}
+.sectionTitle p{margin:0;color:var(--muted);font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border-radius:22px;overflow:hidden;border:1px solid #e5eaf1;box-shadow:0 12px 34px rgba(15,35,70,.08)}
+.cardVisual{height:165px;display:flex;align-items:center;justify-content:center;font-size:70px;background:linear-gradient(135deg,#eef6ff,#fff8c9)}
+.card:nth-child(2) .cardVisual{background:linear-gradient(135deg,#fff7ce,#edf4ff)}
+.card:nth-child(3) .cardVisual{background:linear-gradient(135deg,#edf4ff,#fff)}
+.card:nth-child(4) .cardVisual{background:
+ linear-gradient(rgba(7,29,73,.15),rgba(7,29,73,.55)),
+ url("https://commons.wikimedia.org/wiki/Special:Redirect/file/K%C3%BC%C3%A7%C3%BCkkuyu%20Sahil%20(27072023).jpg") center/cover}
+.cardBody{padding:22px}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:19px}
+.card p{margin:0;color:var(--muted);line-height:1.58}
+.membershipWrap{margin-top:58px;background:
+ linear-gradient(rgba(3,20,49,.91),rgba(3,20,49,.93)),
+ url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%C3%87anakkale%20Deniz.jpg") center/cover;
+ border-radius:28px;padding:34px;color:#fff;box-shadow:0 18px 45px rgba(7,29,73,.18)}
+.membershipTitle{text-align:center;margin-bottom:24px}
+.membershipTitle h2{margin:0 0 8px;font-size:34px}
+.membershipTitle p{margin:0;color:#dce6f6}
+.membership{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tier{padding:26px;border:1px solid rgba(255,213,0,.75);border-radius:20px;background:rgba(0,0,0,.20);backdrop-filter:blur(2px)}
+.tierTop{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.tier h3{font-size:25px;margin:0}
+.price{background:var(--yellow);color:var(--navy);font-size:22px;font-weight:900;padding:10px 14px;border-radius:12px;white-space:nowrap}
+.tier p{color:#e4ebf6;line-height:1.6}
+.tierBtn{display:inline-block;margin-top:8px;background:var(--yellow);color:var(--navy);font-weight:900;padding:13px 18px;border-radius:12px}
+.join{margin-top:56px;background:#fff;border-radius:24px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;box-shadow:0 16px 45px rgba(7,29,73,.10)}
+.contact{padding:34px;background:linear-gradient(135deg,#eef6ff,#f8fbff)}
+.apply{padding:34px;background:linear-gradient(135deg,#fffdf0,#fff7c6)}
+.join h3{margin:0 0 12px;color:var(--navy);font-size:25px}
+.join p{margin:6px 0;color:#45546d;line-height:1.55}
+.phoneRow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.phone{display:inline-block;color:var(--navy);font-size:26px;font-weight:900}
+.callBtn{display:inline-flex;align-items:center;justify-content:center;background:var(--yellow);color:var(--navy);font-weight:900;padding:12px 18px;border-radius:12px;box-shadow:0 7px 16px rgba(7,29,73,.16);border:2px solid var(--navy);min-width:72px}
+.applyBtn{display:inline-block;margin-top:18px;background:var(--yellow);color:var(--navy);font-weight:900;padding:15px 20px;border-radius:13px}
+.bottomBanner{position:relative;overflow:hidden;min-height:360px;margin-top:68px;background:
+ linear-gradient(90deg,rgba(3,20,49,.92),rgba(3,20,49,.46)),
+ url("https://commons.wikimedia.org/wiki/Special:Redirect/file/K%C3%BC%C3%A7%C3%BCkkuyu%20Sahil%20(27072023).jpg") center/cover;color:#fff}
+.bottomInner{max-width:1180px;margin:auto;padding:70px 22px;position:relative;z-index:2}
+.bottomInner h2{font-family:Georgia,serif;font-style:italic;color:var(--yellow);font-size:48px;line-height:1.05;margin:0 0 16px;max-width:650px}
+.bottomInner p{max-width:680px;font-size:18px;line-height:1.6;color:#f1f5fb}
+.footer{background:#031531;color:#fff;text-align:center;padding:24px 18px;font-size:12px;color:#c8d3e5}
+@media(max-width:900px){
+ .hero{min-height:auto}
+ .heroInner{text-align:center;padding:28px 16px 70px}
+ .heroInner>div{margin-left:0;max-width:none}
+ h1{font-size:46px;margin-left:auto;margin-right:auto}
+ .script{font-size:42px}
+ .heroText{margin:auto}
+ .ctaRow{justify-content:center}
+ .cards{grid-template-columns:1fr 1fr}
+}
+@media(max-width:580px){
+ .brand{gap:10px}.brandLogoImg{width:130px;height:130px}.brand span{font-size:17px}.brand small{font-size:10px;letter-spacing:1.2px;margin-top:5px}.navBtn{font-size:12px;padding:10px 11px}
+ h1{font-size:37px}.script{font-size:34px}.heroText{font-size:16px}
+ .heroInner{padding-left:16px;padding-right:16px}
+ .section{padding:48px 16px}
+ .cards,.membership,.join{grid-template-columns:1fr}
+ .sectionTitle h2{font-size:31px}
+ .tierTop{align-items:flex-start;flex-direction:column}
+ .bottomInner h2{font-size:38px}
+}
+.navMenu{position:relative;flex-shrink:0}.navMenu summary{cursor:pointer;list-style:none;color:#ffd500;font-size:28px;padding:8px}.navMenu summary::-webkit-details-marker{display:none}.navMenu a{position:absolute;right:0;top:100%;width:220px;padding:16px;background:#071d49;color:#ffd500;border:1px solid #ffd500;border-radius:12px;font-weight:bold;z-index:10}
+@media(max-width:580px){.nav{padding:16px 10px;gap:4px}.brand{gap:4px}.brand small{letter-spacing:.3px}.navMenu summary{padding:4px}}
+.membership{grid-template-columns:minmax(0,580px);justify-content:center}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="heroBg"></div><div class="heroGlow"></div>
+  <div class="nav">
+    <div class="brand">
+      <img class="brandLogoImg" src="./brand/kucukkuyu-1907.webp?v=1" alt="Küçükkuyu 1907">
+      <span>KÜÇÜKKUYU 1907<small>Sarı Lacivert Sevdalıları</small></span>
+    </div><details class="navMenu"><summary aria-label="Menü">☰</summary><a href="./kurallar.html">Topluluğumuzun Kuralları</a></details></div>
+  <div class="heroInner">
+    <div>
+      <div class="eyebrow">AYNI RENKLER, DAHA GÜÇLÜ YARINLARA</div>
+      <h1>Küçükkuyu 1907</h1>
+      <div class="script">Gel, bize katıl!</div>
+      <div class="heroText">Küçükkuyu'da Fenerbahçe sevgisini paylaşan büyük ailemizin bir parçası ol. Birlikte etkinliklere katıl, duyuruları takip et, dijital taraftar kartını kullan ve üye işyerlerimizde üyelerimize sunulan avantajlardan yararlan.</div>
+      <div class="ctaRow">
+        <a class="primary" href="./uyelik.html">Başvuru Formunu Doldur</a>
+        <a class="secondary" href="#avantajlar">Üye Avantajlarını Gör</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="avantajlar" class="section">
+  <div class="sectionTitle">
+    <div class="kicker">BİRLİKTE DAHA GÜÇLÜYÜZ</div>
+    <h2>Neden Katılmalısın?</h2>
+    <p>Küçükkuyu 1907 olarak üyelerimize birçok ayrıcalık sunuyoruz.</p>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="cardVisual">💳</div><div class="cardBody"><h3>Dijital Taraftar Kartı</h3><p>Telefonundan kolayca taşı, hızlıca göster. Her zaman yanında, her yerde Fenerbahçe seninle.</p></div></div>
+    <div class="card"><div class="cardVisual">🏪</div><div class="cardBody"><h3>Üye İşyeri Avantajları</h3><p>Anlaşmalı işyerlerinde üyelerimize özel indirimler, fırsatlar ve ayrıcalıklardan yararlan.</p></div></div>
+    <div class="card"><div class="cardVisual">📣</div><div class="cardBody"><h3>Duyurular ve Etkinlikler</h3><p>Toplantılar, organizasyonlar, maç buluşmaları ve güncel gelişmeler tek yerde.</p></div></div>
+    <div class="card"><div class="cardVisual">💙💛</div><div class="cardBody"><h3>Güçlü Bir Topluluk</h3><p>Küçükkuyu'da aynı renklere gönül verenlerle bir arada ol. Dostluk, dayanışma ve Fenerbahçe sevgisiyle büyüyen bir aile.</p></div></div>
+  </div>
+
+  <div class="membershipWrap">
+    <div class="membershipTitle"><h2>Üye Ol</h2><p>Sen de bu büyük ailenin bir parçası ol.</p></div>
+    <div class="membership">
+      <div class="tier">
+        <div class="tierTop"><h3>Üye</h3><div class="price">300 TL / Ay</div></div>
+        <p>Dijital taraftar kartı, üye işyeri avantajları, duyurular ve ortak etkinliklere katılım imkânı.</p>
+        <a class="tierBtn" href="./uyelik.html">Üye Ol</a>
+      </div>
+  </div>
+  </div>
+
+  <div class="join">
+    <div class="contact">
+      <h3>Bilgi Almak İsteyenler İçin</h3>
+      <p><strong>Kurucu Başkan: Abdullah Önen</strong></p>
+      <p>Üyelik ve çalışmalarımız hakkında bilgi almak için iletişime geçebilirsiniz.</p>
+      <div class="phoneRow"><a class="phone" href="tel:+905433160849">0543 316 08 49</a><a class="callBtn" href="tel:+905433160849">📞 Ara</a></div>
+    </div>
+    <div class="apply">
+      <h3>Başvuru Formu</h3>
+      <p>Üyelik başvurunu online olarak kolayca tamamla. Formu doldurduktan sonra en kısa sürede seninle iletişime geçeceğiz.</p>
+      <a class="applyBtn" href="./uyelik.html">Başvuru Formuna Git</a>
+    </div>
+  </div>
+</section>
+
+<section class="bottomBanner">
+  <div class="bottomInner">
+    <h2>Sen de Küçükkuyu 1907 ailesine katıl!</h2>
+    <p>Aynı tutkuyu, aynı heyecanı, aynı güzel yarınları birlikte paylaşmak için seni de aramızda görmek istiyoruz.</p>
+    <a class="primary" href="./uyelik.html">Başvuru Formuna Git</a>
+  </div>
+</section>
+
+<div class="footer">Küçükkuyu 1907</div>
+</body>
+</html>
+<!-- tanitim-rebuild: v60 -->
